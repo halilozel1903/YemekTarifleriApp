@@ -8,6 +8,7 @@
 
 /* Begin PBXBuildFile section */
 		9F5B487E210603F100CAF8D7 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9F5B487D210603F100CAF8D7 /* AppDelegate.swift */; };
+		D3C8DD854661CD57EB9570E1 /* Recipe.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6766C860DB0AB5CA0602D758 /* Recipe.swift */; };
 		9F5B4883210603F100CAF8D7 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 9F5B4881210603F100CAF8D7 /* Main.storyboard */; };
 		9F5B4885210603F100CAF8D7 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 9F5B4884210603F100CAF8D7 /* Assets.xcassets */; };
 		9F5B4888210603F100CAF8D7 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 9F5B4886210603F100CAF8D7 /* LaunchScreen.storyboard */; };
@@ -21,6 +22,7 @@
 /* Begin PBXFileReference section */
 		9F5B487A210603F100CAF8D7 /* YemekTarifiApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = YemekTarifiApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		9F5B487D210603F100CAF8D7 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		6766C860DB0AB5CA0602D758 /* Recipe.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Recipe.swift; sourceTree = "<group>"; };
 		9F5B4882210603F100CAF8D7 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
 		9F5B4884210603F100CAF8D7 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		9F5B4887210603F100CAF8D7 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
@@ -63,6 +65,7 @@
 			isa = PBXGroup;
 			children = (
 				9F5B487D210603F100CAF8D7 /* AppDelegate.swift */,
+				6766C860DB0AB5CA0602D758 /* Recipe.swift */,
 				9F5B4881210603F100CAF8D7 /* Main.storyboard */,
 				9FE1C69D210711490022ADE7 /* Header */,
 				9FE1C69C2107111C0022ADE7 /* Read Recipe */,
@@ -119,7 +122,7 @@
 			isa = PBXProject;
 			attributes = {
 				LastSwiftUpdateCheck = 0940;
-				LastUpgradeCheck = 0940;
+				LastUpgradeCheck = 2700;
 				ORGANIZATIONNAME = "Halil Özel";
 				TargetAttributes = {
 					9F5B4879210603F100CAF8D7 = {
@@ -168,6 +171,7 @@
 				9F5B48902106049100CAF8D7 /* HeaderTableViewController.swift in Sources */,
 				9F5B4892210604C100CAF8D7 /* HeaderTableViewCell.swift in Sources */,
 				9F5B487E210603F100CAF8D7 /* AppDelegate.swift in Sources */,
+				D3C8DD854661CD57EB9570E1 /* Recipe.swift in Sources */,
 				9FE1C69B210710F10022ADE7 /* ReadRecipeTableViewCell.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -245,7 +249,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 11.4;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				MTL_ENABLE_DEBUG_INFO = YES;
 				ONLY_ACTIVE_ARCH = YES;
 				SDKROOT = iphoneos;
@@ -299,7 +303,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 11.4;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				SDKROOT = iphoneos;
 				SWIFT_COMPILATION_MODE = wholemodule;
@@ -321,7 +325,7 @@
 				);
 				PRODUCT_BUNDLE_IDENTIFIER = com.halil.ozel.YemekTarifiApp;
 				PRODUCT_NAME = "$(TARGET_NAME)";
-				SWIFT_VERSION = 4.0;
+				SWIFT_VERSION = 6.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
 			};
 			name = Debug;
@@ -339,7 +343,7 @@
 				);
 				PRODUCT_BUNDLE_IDENTIFIER = com.halil.ozel.YemekTarifiApp;
 				PRODUCT_NAME = "$(TARGET_NAME)";
-				SWIFT_VERSION = 4.0;
+				SWIFT_VERSION = 6.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
 			};
 			name = Release;

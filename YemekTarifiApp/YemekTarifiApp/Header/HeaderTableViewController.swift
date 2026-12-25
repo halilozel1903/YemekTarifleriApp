@@ -1,94 +1,24 @@
-//
-//  HeaderTableViewController.swift
-//  YemekTarifiApp
-//
-//  Created by Halil Özel on 23.07.2018.
-//  Copyright © 2018 Halil Özel. All rights reserved.
-//
-
 import UIKit
 
+/// The list of recipes.
 class HeaderTableViewController: UITableViewController {
-    
-    let headerArray = ["Mercimek Çorbası",
-                       "Tavuk Şiş",
-                       "Bulgur Pilavı",
-                       "Ayran",
-                       "Çoban Salata",
-                       "Künefe"]
-
-    override func viewDidLoad() {
-        super.viewDidLoad()
-
-        tableView.tableFooterView = UIView() // cell kadar göster diğerlerini ekranda gösterme
-       
-    }
-
-    override func didReceiveMemoryWarning() {
-        super.didReceiveMemoryWarning()
-        // Dispose of any resources that can be recreated.
-    }
-
-    // MARK: - Table view data source
-
-    override func numberOfSections(in tableView: UITableView) -> Int {
-        // #warning Incomplete implementation, return the number of sections
-        return 1
-    }
+    private let recipes = Recipe.all
 
     override func tableView(_ tableView: UITableView, numberOfRowsInSection section: Int) -> Int {
-        // #warning Incomplete implementation, return the number of rows
-        return headerArray.count
+        recipes.count
     }
-    
-    
+
     override func tableView(_ tableView: UITableView, cellForRowAt indexPath: IndexPath) -> UITableViewCell {
-        
-        let cell = tableView.dequeueReusableCell(withIdentifier: "HeaderCell", for: indexPath) as! HeaderTableViewCell
-        
-        let rowNumber = indexPath.row
-        
-        cell.headerText.text = headerArray[rowNumber]
-        
+        let cell = tableView.dequeueReusableCell(withIdentifier: "HeaderCell", for: indexPath)
+        (cell as? HeaderTableViewCell)?.headerText.text = recipes[indexPath.row].name
         return cell
     }
-    
-    
-    
-    // cell'e tıklanınca açılmasına yarayan yapı
-    override func tableView(_ tableView: UITableView, didSelectRowAt indexPath: IndexPath) {
-        
-        let rowNumber = indexPath.row
-       
-       
-        
-        // bir sonraki sayfaya geçmeye yarar.
-        let vc = self.storyboard?.instantiateViewController(withIdentifier: "ReadRecipeStoryboardID") as! ReadRecipeViewController
-        
-         vc.selectedRow = rowNumber
-        
-        vc.title = headerArray[rowNumber] // title güncelle
-        
-        self.show(vc, sender: nil)
-        
-        
-    }
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
 
-  
+    override func tableView(_ tableView: UITableView, didSelectRowAt indexPath: IndexPath) {
+        tableView.deselectRow(at: indexPath, animated: true)
+        let controller = storyboard?.instantiateViewController(withIdentifier: "ReadRecipeStoryboardID")
+        guard let controller = controller as? ReadRecipeViewController else { return }
+        controller.recipe = recipes[indexPath.row]
+        show(controller, sender: self)
+    }
 }
