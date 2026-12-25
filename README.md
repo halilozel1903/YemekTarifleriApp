@@ -6,7 +6,9 @@
 
 An iPhone and iPad app with six classic Turkish recipes, written in Swift with UIKit. It shows how to use table views: a list, custom cells and rows that get their height from their content.
 
-<!-- shots -->
+| Recipes | A recipe |
+| :---: | :---: |
+| <img src="docs/screenshots/recipes.png" width="220" alt="Recipes"> | <img src="docs/screenshots/recipe.png" width="220" alt="A recipe"> |
 
 ## How it works
 
