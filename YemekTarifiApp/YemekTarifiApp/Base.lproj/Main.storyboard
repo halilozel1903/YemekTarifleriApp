@@ -136,7 +136,7 @@
                             <constraint firstItem="GDn-oy-UUD" firstAttribute="trailing" secondItem="eiG-e5-81o" secondAttribute="trailing" id="cab-xE-bjQ"/>
                             <constraint firstItem="GDn-oy-UUD" firstAttribute="leading" secondItem="eiG-e5-81o" secondAttribute="leading" id="egZ-VN-Qhb"/>
                             <constraint firstItem="owU-U0-bdQ" firstAttribute="leading" secondItem="eiG-e5-81o" secondAttribute="leading" id="hnP-41-uVx"/>
-                            <constraint firstItem="GDn-oy-UUD" firstAttribute="bottom" secondItem="eiG-e5-81o" secondAttribute="bottom" id="p3Z-Ic-T52"/>
+                            <constraint firstItem="GDn-oy-UUD" firstAttribute="bottom" secondItem="4lu-nJ-aZs" secondAttribute="bottom" id="p3Z-Ic-T52"/>
                         </constraints>
                         <viewLayoutGuide key="safeArea" id="eiG-e5-81o"/>
                     </view>
